@@ -38,10 +38,10 @@
         <elementListCompartment Id="00714dbd-88cf-413f-befc-2845ac06991c" absoluteBounds="12.015, 9.71, 1.9700000000000002, 0.63399251302083326" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
       </nestedChildShapes>
     </classShape>
-    <classShape Id="4c48d41a-59e0-46ba-afe3-ce8397cd4d75" absoluteBounds="8.875, 2.75, 2, 1.7708968098958322">
+    <classShape Id="4c48d41a-59e0-46ba-afe3-ce8397cd4d75" absoluteBounds="11, 3.625, 2, 1.7708968098958322">
       <DataClassMoniker Name="/NorthClassesDataContext/Order_Detail" />
       <nestedChildShapes>
-        <elementListCompartment Id="afb068d7-ded2-489a-bc20-fac85482b831" absoluteBounds="8.89, 3.21, 1.9700000000000002, 1.2108968098958333" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+        <elementListCompartment Id="afb068d7-ded2-489a-bc20-fac85482b831" absoluteBounds="11.015, 4.085, 1.9700000000000002, 1.2108968098958333" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
       </nestedChildShapes>
     </classShape>
     <classShape Id="49e70a13-c1de-41ca-ad40-c7c45b4f3c6c" absoluteBounds="6.125, 1.625, 2, 3.5016097005208322">
@@ -101,14 +101,14 @@
         <classShapeMoniker Id="9e6258fe-1a04-4115-987d-f7ccfbfd7970" />
       </nodes>
     </associationConnector>
-    <associationConnector edgePoints="[(5.5 : 9.84699625651042); (8.94791666666667 : 9.84699625651042 : JumpStart); (9.11458333333333 : 9.84699625651042 : JumpEnd); (12 : 9.84699625651042)]" fixedFrom="Algorithm" fixedTo="Algorithm">
+    <associationConnector edgePoints="[(5.5 : 9.78125); (11.5416666666667 : 9.78125 : JumpStart); (11.7083333333333 : 9.78125 : JumpEnd); (12 : 9.78125)]" fixedFrom="Algorithm" fixedTo="Algorithm">
       <AssociationMoniker Name="/NorthClassesDataContext/Employee/Employee_EmployeeTerritory" />
       <nodes>
         <classShapeMoniker Id="9e6258fe-1a04-4115-987d-f7ccfbfd7970" />
         <classShapeMoniker Id="42fba1ff-2f08-487b-b2b0-651feee8b5ad" />
       </nodes>
     </associationConnector>
-    <associationConnector edgePoints="[(8.125 : 3.63544840494792); (8.875 : 3.63544840494792)]" fixedFrom="Algorithm" fixedTo="Algorithm">
+    <associationConnector edgePoints="[(8.125 : 4.37580485026042); (11 : 4.37580485026042)]" fixedFrom="Algorithm" fixedTo="Algorithm">
       <AssociationMoniker Name="/NorthClassesDataContext/Order/Order_Order_Detail" />
       <nodes>
         <classShapeMoniker Id="49e70a13-c1de-41ca-ad40-c7c45b4f3c6c" />
@@ -129,7 +129,7 @@
         <classShapeMoniker Id="49e70a13-c1de-41ca-ad40-c7c45b4f3c6c" />
       </nodes>
     </associationConnector>
-    <associationConnector edgePoints="[(8.25 : 17.1162019856771); (9.03125 : 17.1162019856771); (9.03125 : 4.52089680989583)]" fixedFrom="Algorithm" fixedTo="Algorithm">
+    <associationConnector edgePoints="[(8.25 : 17.1162019856771); (11.625 : 17.1162019856771); (11.625 : 5.39589680989583)]" fixedFrom="Algorithm" fixedTo="Algorithm">
       <AssociationMoniker Name="/NorthClassesDataContext/Product/Product_Order_Detail" />
       <nodes>
         <classShapeMoniker Id="54096fdf-b3e0-43f4-89ea-8e77c34316f4" />
@@ -157,19 +157,37 @@
         <classShapeMoniker Id="54096fdf-b3e0-43f4-89ea-8e77c34316f4" />
       </nodes>
     </associationConnector>
-    <associationConnector edgePoints="[(11.25 : 7.81814697265625); (13 : 7.81814697265625); (13 : 9.25)]" fixedFrom="Algorithm" fixedTo="Algorithm">
+    <associationConnector edgePoints="[(11.25 : 7.81814697265625); (11.5416666666667 : 7.81814697265625 : JumpStart); (11.7083333333333 : 7.81814697265625 : JumpEnd); (13 : 7.81814697265625); (13 : 9.25)]" fixedFrom="Algorithm" fixedTo="Algorithm">
       <AssociationMoniker Name="/NorthClassesDataContext/Territory/Territory_EmployeeTerritory" />
       <nodes>
         <classShapeMoniker Id="b2c4cbbc-dfd4-4b68-a078-7157688c1444" />
         <classShapeMoniker Id="42fba1ff-2f08-487b-b2b0-651feee8b5ad" />
       </nodes>
     </associationConnector>
-    <associationConnector edgePoints="[(8.375 : 7.84699625651042); (8.94791666666667 : 7.84699625651042 : JumpStart); (9.11458333333333 : 7.84699625651042 : JumpEnd); (9.25 : 7.84699625651042)]" fixedFrom="Algorithm" fixedTo="Algorithm">
+    <associationConnector edgePoints="[(8.375 : 7.84699625651042); (9.25 : 7.84699625651042)]" fixedFrom="Algorithm" fixedTo="Algorithm">
       <AssociationMoniker Name="/NorthClassesDataContext/Region/Region_Territory" />
       <nodes>
         <classShapeMoniker Id="3cac4058-3ad2-44e8-8007-5af534dac66a" />
         <classShapeMoniker Id="b2c4cbbc-dfd4-4b68-a078-7157688c1444" />
       </nodes>
     </associationConnector>
+    <classShape Id="2eeeb334-50d9-43c5-bc72-116cecf9b366" absoluteBounds="6.25, 10.375, 2, 2.9247054036458309">
+      <DataClassMoniker Name="/NorthClassesDataContext/Alphabetical_list_of_product" />
+      <nestedChildShapes>
+        <elementListCompartment Id="0e1c1d66-990b-41f9-884d-ee9d34fea0b7" absoluteBounds="6.265, 10.835, 1.9700000000000002, 2.364705403645833" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="8728b191-ba09-4868-887c-b74e267963e2" absoluteBounds="9.25, 1.375, 2, 1.1939925130208335">
+      <DataClassMoniker Name="/NorthClassesDataContext/Category_Sales_for_1997" />
+      <nestedChildShapes>
+        <elementListCompartment Id="d330748b-e645-44ce-a33a-2a11b7f971ff" absoluteBounds="9.265, 1.835, 1.9700000000000002, 0.63399251302083326" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="754df5f3-4133-4009-a082-5a1631a99164" absoluteBounds="9.25, 12.375, 2, 1.1939925130208344">
+      <DataClassMoniker Name="/NorthClassesDataContext/Current_Product_List" />
+      <nestedChildShapes>
+        <elementListCompartment Id="e0251168-12c6-4e70-b179-80c68fe0e189" absoluteBounds="9.265, 12.835, 1.9700000000000002, 0.63399251302083326" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
   </nestedChildShapes>
 </ordesignerObjectsDiagram>

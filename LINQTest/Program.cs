@@ -126,22 +126,25 @@ namespace LINQTest
             //    context.SubmitChanges();
             //}
 
-            var region = context.Regions.FirstOrDefault(r => r.RegionID == 3212);
-            if (region != null)
-            {
-                context.Regions.DeleteOnSubmit(region);
-                context.SubmitChanges();
-            }
+            //var region = context.Regions.FirstOrDefault(r => r.RegionID == 3212);
+            //if (region != null)
+            //{
+            //    context.Regions.DeleteOnSubmit(region);
+            //    context.SubmitChanges();
+            //}
 
 
-            var regions = from r in context.Regions
-                          where r.RegionID == 3212
-                          select r;
+            //var regions = from r in context.Regions
+            //              where r.RegionID == 3212
+            //              select r;
 
-            foreach (var r in regions)
-            {
-                Console.WriteLine($"{r.RegionID} - {r.RegionDescription}");
-            }
+            //foreach (var r in regions)
+            //{
+            //    Console.WriteLine($"{r.RegionID} - {r.RegionDescription}");
+            //}
+
+
+            var result = context.Alphabetical_list_of_products;
 
         }
     }
